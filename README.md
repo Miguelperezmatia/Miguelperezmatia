@@ -6,10 +6,10 @@ Me gusta construir aplicaciones completas, de la interfaz a los datos: escritori
 
 ## 🛠️ Tecnologías
 
-**Lenguajes:** Java · Kotlin · Python · JavaScript · TypeScript · PHP · SQL
-**Frontend y móvil:** React Native · React · HTML · CSS · JavaFX
-**Datos:** pandas · scikit-learn · Jupyter · Databricks
-**Herramientas:** Git · GitHub · Maven · IntelliJ IDEA · VS Code
+- **Lenguajes:** Java · Kotlin · Python · JavaScript · TypeScript · PHP · SQL
+- **Frontend y móvil:** React Native · React · HTML · CSS · JavaFX
+- **Datos:** pandas · scikit-learn · Jupyter · Databricks
+- **Herramientas:** Git · GitHub · Maven · IntelliJ IDEA · VS Code
 
 ## 🚀 Proyectos destacados
 
@@ -26,4 +26,4 @@ Me gusta construir aplicaciones completas, de la interfaz a los datos: escritori
 
 ## 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Miguel%20Pérez-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-pérez-matía/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Miguel%20Pérez-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-p%C3%A9rez-mat%C3%ADa/)
